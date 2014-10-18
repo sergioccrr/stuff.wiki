@@ -3,6 +3,7 @@
 0.0.0.0    app.yieldify.com
 0.0.0.0    beacon-6.newrelic.com
 0.0.0.0    js-agent.newrelic.com
+0.0.0.0    www.googleadservices.com
 0.0.0.0    www.google-analytics.com
 0.0.0.0    ssl.google-analytics.com
 0.0.0.0    sb.scorecardresearch.com
