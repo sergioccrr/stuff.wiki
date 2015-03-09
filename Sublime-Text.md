@@ -15,3 +15,9 @@
     "trim_trailing_white_space_on_save": true
 }
 ```
+
+
+#### Mac OS X Command Line
+```
+ln -s "/Applications/Sublime Text 2.app/Contents/SharedSupport/bin/subl" /usr/local/bin
+```
