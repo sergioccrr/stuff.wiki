@@ -21,3 +21,9 @@
 ```
 ln -s "/Applications/Sublime Text 2.app/Contents/SharedSupport/bin/subl" /usr/local/bin
 ```
+
+
+#### Associate extension with syntax
+```
+View -> Syntax -> Open all with current extension as...
+```
