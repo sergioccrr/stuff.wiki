@@ -15,3 +15,7 @@
     "trim_trailing_white_space_on_save": true
 }
 ```
+
+
+#### Alias on Mac OS X
+`ln -s "/Applications/Sublime\ Text\ 2.app/Contents/SharedSupport/bin/subl" ~/bin/subl`
