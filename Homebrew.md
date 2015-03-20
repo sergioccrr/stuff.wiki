@@ -31,3 +31,10 @@ https://github.com/jakubroztocil/httpie
 **Node.js**
 
 `$ brew install node`
+
+***
+
+
+**nmap**
+
+`$ brew install nmap`
