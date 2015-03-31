@@ -4,6 +4,7 @@
 * JsFormat - https://github.com/jdc0589/JsFormat
 * HTML Mustache - https://github.com/adamchainz/SublimeHTMLMustache
 * sublime-react - https://github.com/reactjs/sublime-react
+* ApacheConf - https://github.com/colinta/ApacheConf.tmLanguage
 
 
 #### Preferences
