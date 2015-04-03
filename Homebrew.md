@@ -20,23 +20,16 @@ https://github.com/jakubroztocil/httpie
 ***
 
 
-**wget**
-
-`$ brew install wget`
-
-
-***
-
-
 **Node.js**
 
 https://nodejs.org/
 
 `$ brew install node`
 
+
 ***
 
 
-**nmap**
+**Basic tools**
 
-`$ brew install nmap`
+`$ brew install nmap watch wget`
