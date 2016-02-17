@@ -19,8 +19,10 @@
 
 **Preferences -> Key Bindings - User**
 ```json
-{ "keys": ["ctrl+ç"], "command": "toggle_comment", "args": { "block": false } },
-{ "keys": ["ctrl+shift+ç"], "command": "toggle_comment", "args": { "block": true } }
+[
+	{ "keys": ["ctrl+ç"], "command": "toggle_comment", "args": { "block": false } },
+	{ "keys": ["ctrl+shift+ç"], "command": "toggle_comment", "args": { "block": true } }
+]
 ```
 
 #### Mac OS X Command Line
