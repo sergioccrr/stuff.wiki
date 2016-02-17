@@ -17,8 +17,8 @@
 }
 ```
 
+**Preferences -> Key Bindings - User**
 ```json
-# Preferences->Key Bindings -> User
 { "keys": ["ctrl+ç"], "command": "toggle_comment", "args": { "block": false } },
 { "keys": ["ctrl+shift+ç"], "command": "toggle_comment", "args": { "block": true } }
 ```
