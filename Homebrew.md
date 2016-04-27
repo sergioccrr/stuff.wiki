@@ -39,4 +39,7 @@ $ brew tap homebrew/versions
 $ brew tap homebrew/homebrew-php
 # brew unlink php56
 $ brew install php70 --with-postgresql
+
+# checking if the location of ZLIB install directory is defined... no
+$ xcode-select --install
 ```
