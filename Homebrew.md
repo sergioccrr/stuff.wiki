@@ -1,3 +1,8 @@
+#### Basic tools
+
+`$ brew install nmap watch wget`
+
+
 #### Packages
 
 **jq** - Command line JSON processor.
@@ -27,9 +32,11 @@ https://nodejs.org/
 `$ brew install node`
 
 
-***
-
-
-**Basic tools**
-
-`$ brew install nmap watch wget`
+#### PHP 7 (with support for PostgreSQL)
+```sh
+$ brew tap homebrew/dupes
+$ brew tap homebrew/versions
+$ brew tap homebrew/homebrew-php
+# brew unlink php56
+$ brew install php70 --with-postgresql
+```
