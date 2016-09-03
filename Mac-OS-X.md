@@ -1,8 +1,8 @@
 #### Disable Alt+Space = Non-breaking space
 ```
-$ mkdir /Library/keyBindings
+$ mkdir ~/Library/keyBindings
 
-$ nano /Library/keyBindings/DefaultKeyBinding.dict
+$ nano ~/Library/keyBindings/DefaultKeyBinding.dict
 ```
 > {  
 > 	"~ " = ("insertText:", " ");  
