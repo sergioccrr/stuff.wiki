@@ -1,3 +1,14 @@
+#### Disable Alt+Space = Non-breaking space
+```
+$ mkdir /Library/keyBindings
+
+$ nano /Library/keyBindings/DefaultKeyBinding.dict
+```
+> {  
+> 	"~ " = ("insertText:", " ");  
+> }  
+
+
 #### Cambiar la ubicación donde se guardan las capturas de pantalla
 
 ```
